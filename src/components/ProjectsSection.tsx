@@ -102,7 +102,7 @@ const ProjectsSection = () => (
               {project.image ? (
                 <a href={project.url} target="_blank" rel="noopener noreferrer" className="flex flex-col flex-1">
                   <div className="h-44 bg-white overflow-hidden">
-                    <img src={project.image} alt={project.title} className="w-full h-full object-contain p-4" />
+                    <img src={`${import.meta.env.BASE_URL}${project.image.replace(/^\//, '')}`} alt={project.title} className="w-full h-full object-contain p-4" />
                   </div>
                   <div className="p-6 flex flex-col flex-1">
                     <h3 className="font-heading font-bold text-lg text-foreground mb-2 inline-flex items-center gap-2">

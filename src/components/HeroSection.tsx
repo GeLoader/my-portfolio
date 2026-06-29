@@ -12,7 +12,7 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-hero-gradient" />
       <div
         className="absolute inset-0 opacity-40"
-        style={{ backgroundImage: `url(/tech_portfolio_background.png)`, backgroundSize: "cover", backgroundPosition: "center" }}
+        style={{ backgroundImage: `url(${import.meta.env.BASE_URL}tech_portfolio_background.png)`, backgroundSize: "cover", backgroundPosition: "center" }}
       />
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-background" />
 

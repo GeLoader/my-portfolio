@@ -74,7 +74,7 @@ const SkillsSection = () => (
   <section id="skills" className="relative py-20 lg:py-28 bg-muted/50 overflow-hidden">
     <div
       className="absolute inset-0 opacity-[0.15]"
-      style={{ backgroundImage: `url(/tech_portfolio_background.png)`, backgroundSize: "cover", backgroundPosition: "center" }}
+      style={{ backgroundImage: `url(${import.meta.env.BASE_URL}tech_portfolio_background.png)`, backgroundSize: "cover", backgroundPosition: "center" }}
     />
     <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <SectionHeading label="Skills" title="My Skills" description="Technologies and tools I work with" />
