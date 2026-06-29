@@ -26,7 +26,7 @@ const AboutSection = () => (
             I'm Enrique Ferolino Jr., an IT professional from Sindangan, Zamboanga del Norte, Philippines. With a Bachelor of Science in Information Technology, I have experience in web development, software solutions, and technical support.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-6">
-            I worked as an IT Staff at LGU Siayan from 2019 to 2022 managing websites and computerized systems. Then I worked as a Software Developer from 2022 to 2023, handling website management, updates, hosting, and SEO. I have built projects like government systems, Shopify stores, and more using WordPress, React, PHP, VB.Net, Excel VBA, MSSQL, and other tools.
+            I worked as an IT Staff at LGU Siayan from 2019 to 2022 managing websites and computerized systems. Then I worked as a Software Developer from 2022 to 2025, handling website management, updates, hosting, and SEO. I have built projects like government systems, Shopify stores, and more using WordPress, React, PHP, VB.Net, Excel VBA, MSSQL, and other tools.
           </p>
           <div className="flex flex-wrap gap-4">
             {[
